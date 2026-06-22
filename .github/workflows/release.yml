@@ -1,9 +1,9 @@
-name: Auto Release on Push to Master
+name: Auto Release on Push to Main
 
 on:
   push:
     branches:
-      - master
+      - main
 
 jobs:
   release:
